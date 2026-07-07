@@ -2,6 +2,7 @@ import { defineRouteConfig } from "@medusajs/admin-sdk"
 import { Container, Heading, Text, Badge, Table } from "@medusajs/ui"
 import { ChartBar } from "@medusajs/icons"
 import { useEffect, useState } from "react"
+import { sdk } from "../../lib/client"
 
 type EmailStats = {
     delivered: number
@@ -41,9 +42,8 @@ const BrevoAnalyticsPage = () => {
     const [error, setError] = useState<string | null>(null)
 
     useEffect(() => {
-        fetch("/admin/brevo-plugin-settings/analytics", { credentials: "include" })
-            .then((res) => res.json())
-            .then((d) => {
+        sdk.client.fetch("/admin/brevo-plugin-settings/analytics")
+            .then((d: any) => {
                 setData(d)
                 setLoading(false)
             })

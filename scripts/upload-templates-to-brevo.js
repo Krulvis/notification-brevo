@@ -19,8 +19,8 @@ if (!API_KEY) {
     process.exit(1)
 }
 
-const SENDER_NAME = process.env.BREVO_SENDER_NAME || "FRAGILE CLUB"
-const SENDER_EMAIL = process.env.BREVO_SENDER_EMAIL || "no-reply@fragile.club"
+const SENDER_NAME = process.env.BREVO_SENDER_NAME || "Limit Latex"
+const SENDER_EMAIL = process.env.BREVO_SENDER_EMAIL || "noreply@limitlatex.com"
 const TEMPLATES_DIR = path.join(__dirname, "..", "templates")
 
 // Template definitions: { filename, name, subject }
@@ -28,7 +28,7 @@ const TEMPLATES = [
     { file: "order-placed.html", name: "Order Placed", subject: "Order Confirmation #{{ params.display_id }}" },
     { file: "order-canceled.html", name: "Order Canceled", subject: "Order Canceled #{{ params.display_id }}" },
     { file: "order-delivered.html", name: "Order Delivered", subject: "Your Order Has Been Delivered" },
-    { file: "customer-created.html", name: "Customer Welcome", subject: "Welcome to FRAGILE" },
+    { file: "customer-created.html", name: "Customer Welcome", subject: "Welcome to Limit Latex" },
     { file: "promotion-new-customer.html", name: "Welcome Discount", subject: "A Gift For You — Exclusive Discount Inside" },
     { file: "shipment-confirmed.html", name: "Shipment Confirmed", subject: "Your Order Has Been Shipped" },
     { file: "abandoned-cart.html", name: "Abandoned Cart", subject: "You Left Something Behind" },

@@ -36,14 +36,15 @@
     "prepublishOnly": "medusa plugin:build"
   },
   "devDependencies": {
-    "@medusajs/admin-sdk": "^2.15.5",
-    "@medusajs/cli": "^2.15.5",
-    "@medusajs/framework": "^2.15.5",
-    "@medusajs/icons": "^2.15.5",
-    "@medusajs/medusa": "^2.15.5",
-    "@medusajs/test-utils": "^2.15.5",
-    "@medusajs/ui": "^4.1.15",
-    "@swc/core": "1.5.7",
+    "@medusajs/admin-sdk": ">=2.17.2",
+    "@medusajs/js-sdk": ">=2.17.2",
+    "@medusajs/admin-shared": ">=2.17.2",
+    "@medusajs/cli": ">=2.17.2",
+    "@medusajs/framework": ">=2.17.2",
+    "@medusajs/icons": ">=2.17.2",
+    "@medusajs/medusa": ">=2.17.2",
+    "@medusajs/test-utils": ">=2.17.2",
+    "@swc/core": "^1.7.28",
     "@types/node": "^20.0.0",
     "@types/react": "^18.3.2",
     "@types/react-dom": "^18.2.25",
@@ -58,13 +59,7 @@
     "yalc": "^1.0.0-pre.53"
   },
   "peerDependencies": {
-    "@medusajs/admin-sdk": ">=2.13.0",
-    "@medusajs/cli": ">=2.13.0",
-    "@medusajs/framework": ">=2.13.0",
-    "@medusajs/icons": ">=2.13.0",
-    "@medusajs/medusa": ">=2.13.0",
-    "@medusajs/test-utils": ">=2.13.0",
-    "@medusajs/ui": ">=4.1.0",
+    "@medusajs/ui": ">=4.1.19",
     "@mikro-orm/cli": "6.4.3",
     "@mikro-orm/core": "6.4.3",
     "@mikro-orm/knex": "6.4.3",
@@ -76,9 +71,9 @@
   "engines": {
     "node": ">=20"
   },
-  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
   "dependencies": {
     "@getbrevo/brevo": "^4.0.1"
   },
+  "packageManager": "pnpm@10.12.3",
   "main": "index.js"
 }
