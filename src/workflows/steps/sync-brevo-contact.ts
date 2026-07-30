@@ -1,5 +1,6 @@
 import { createStep, StepResponse } from "@medusajs/framework/workflows-sdk"
 import { BREVO_SETTINGS_MODULE } from "../../modules/brevo-settings"
+import { Logger } from "@medusajs/framework/types"
 
 /**
  * Step: Sync a contact to Brevo when customer is created or places an order.
@@ -13,7 +14,7 @@ export const syncBrevoContactStep = createStep(
         phone?: string
         orderId?: string
     }, { container }) => {
-        const logger = container.resolve("logger")
+        const logger = container.resolve("logger") as Logger
 
         // Check if contact sync is enabled
         let settings: any

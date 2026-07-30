@@ -10,6 +10,7 @@ import { syncBrevoContactStep } from "./steps/sync-brevo-contact"
 import { trackBrevoEventStep } from "./steps/track-brevo-event"
 import { resolveLocaleStep } from "./steps/resolve-locale"
 import { BREVO_SETTINGS_MODULE } from "../modules/brevo-settings"
+import { Logger } from "@medusajs/framework/types"
 
 type WorkflowInput = {
   id: string
@@ -40,7 +41,7 @@ const autoCreateAndSendPromotionStep = createStep(
     customerId: string
     locale?: string
   }, { container }) => {
-    const logger = container.resolve("logger")
+    const logger = container.resolve("logger") as Logger
     const Modules = await import("@medusajs/framework/utils").then(m => m.Modules)
 
     // ── Load settings ──

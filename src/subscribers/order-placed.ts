@@ -2,7 +2,7 @@ import type {
     SubscriberArgs,
     SubscriberConfig,
   } from "@medusajs/framework"
-  import { sendOrderConfirmationWorkflow } from "../workflows/send-order-confirmation"
+  import { sendOrderConfirmationWorkflow } from "../workflows"
   
   export default async function orderPlacedHandler({
     event: { data },

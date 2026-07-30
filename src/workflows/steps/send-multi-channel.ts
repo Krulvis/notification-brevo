@@ -1,5 +1,6 @@
 import { createStep, StepResponse } from "@medusajs/framework/workflows-sdk"
 import { BREVO_SETTINGS_MODULE } from "../../modules/brevo-settings"
+import { Logger } from "@medusajs/framework/types"
 
 /**
  * Step: Send SMS and/or WhatsApp notification via Brevo.
@@ -13,7 +14,7 @@ export const sendMultiChannelStep = createStep(
         event: string // e.g. "order_placed", "shipment_created"
         displayId?: string | number
     }, { container }) => {
-        const logger = container.resolve("logger")
+        const logger = container.resolve("logger") as Logger
 
         if (!input.phone) {
             return new StepResponse({ sms: false, whatsapp: false })

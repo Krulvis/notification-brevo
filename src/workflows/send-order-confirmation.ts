@@ -38,7 +38,7 @@ export const sendOrderConfirmationWorkflow = createWorkflow(
 		const { data: orders } = useQueryGraphStep({
 			entity: "order",
 			fields: [
-				"*", "id", "created_at", "email", "currency_code", "display_id",
+                "id", "created_at", "email", "currency_code", "display_id",
 				"subtotal", "shipping_subtotal", "total", "items.*",
 				"billing_address.*", "shipping_address.*",
 				"payment_collections.*", "payment_collections.payments.*",

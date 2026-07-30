@@ -1,5 +1,6 @@
 import { createStep, StepResponse } from "@medusajs/framework/workflows-sdk"
 import { BREVO_SETTINGS_MODULE } from "../../modules/brevo-settings"
+import { Logger } from "@medusajs/framework/types"
 
 /**
  * Step: Track an event in Brevo for automation triggers.
@@ -11,7 +12,7 @@ export const trackBrevoEventStep = createStep(
         event: string
         eventdata?: Record<string, any>
     }, { container }) => {
-        const logger = container.resolve("logger")
+        const logger = container.resolve("logger") as Logger
 
         let settings: any
         try {
